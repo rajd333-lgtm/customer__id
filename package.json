@@ -1,0 +1,31 @@
+{
+  "name": "customer_id",
+  "version": "1.0.0",
+  "description": "Bitespeed Identity Reconciliation Service",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sql.js": "^1.10.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.5",
+    "@types/sql.js": "^1.4.9",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rajd333-lgtm/customer_id.git"
+  },
+  "author": "rajd333-lgtm",
+  "license": "MIT"
+}
